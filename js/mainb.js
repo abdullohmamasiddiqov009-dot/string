@@ -12,11 +12,11 @@
 // console.log(natija);
 // ====================================================
 // 4. Matn ichida nechta 'a' harfi borligini aniqlang. Misol: 'banana' → 3
-// let matn = prompt("matn yoz"); 
+// let matn = prompt("matn yoz");
 // let count = 0;
 // for (let i = 0; i < matn.length; i++) {
 //     if (matn[i] === 'a') {
-//         count++; 
+//         count++;
 //     }
 // }
 // console.log(count);
@@ -33,3 +33,31 @@
 // let matn =prompt('matn kirt')
 //  console.log(matn.includes('js'));
 // ==========================================================
+// 8. Matndan faqat birinchi 5 ta belgini chiqarib bering. Misol: 'javascript' → javas
+// let str = 'javascript';
+// let result = str.substring(0, 5);
+// console.log(result);
+// ==============================================================
+// 9. Matndan oxirgi 3 ta belgini chiqarib bering. Misol: 'javascript' → ipt
+// let str = 'javascript';
+// let result = str.slice(-3);
+// console.log(result);
+// ==================================================
+//  10. Matndagi bo‘sh joylar sonini aniqlang. Misol: 'hello world js' → 2
+// let str = prompt("so'z yozi g");
+// let up = str.split(' ').length - 1;
+// console.log(up);
+// =======================================================================================
+// 11. matn berilgan ichida nechta unli borligini aniqlang 'a,i,u,e,o'unlilar
+// let str = prompt('matn yoz');
+// let unli = 'aeiou';
+// let count = 0;
+
+// for (let i = 0; i < str.length; i++) {
+//     if (unli.includes(str[i])) {
+//         count++;
+//     }
+// }
+
+// console.log(count);
+// ==============================================================
